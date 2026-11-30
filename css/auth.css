@@ -1,0 +1,230 @@
+
+/* =================================
+   TALENTPROOF AI AUTHENTICATION
+   MODERN ORANGE THEME
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #202124;
+    color: #F8F7F2;
+
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+}
+
+/* Main Container */
+
+.auth-container {
+    width: 100%;
+    max-width: 440px;
+
+    background: #34363A;
+
+    border: 1px solid rgba(248, 247, 242, 0.15);
+    border-radius: 18px;
+
+    padding: 35px;
+
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+}
+
+/* Logo */
+
+.logo {
+    text-align: center;
+    font-size: 27px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.logo span {
+    color: #F28C28;
+}
+
+.subtitle {
+    text-align: center;
+    color: #B8B8B3;
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+
+/* Login Signup Tabs */
+
+.tabs {
+    display: flex;
+
+    background: #202124;
+
+    border-radius: 9px;
+    padding: 5px;
+
+    margin-bottom: 25px;
+}
+
+.tabs button {
+    width: 50%;
+    padding: 12px;
+
+    border: none;
+    border-radius: 7px;
+
+    background: transparent;
+    color: #B8B8B3;
+
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.tabs button.active {
+    background: linear-gradient(
+        90deg,
+        #F28C28,
+        #FFB45E
+    );
+
+    color: #202124;
+}
+
+/* Form */
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #F8F7F2;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+
+    background: #202124;
+
+    border: 1px solid #55575B;
+    border-radius: 8px;
+
+    color: #F8F7F2;
+    outline: none;
+}
+
+input:focus {
+    border-color: #F28C28;
+    box-shadow: 0 0 0 2px rgba(242, 140, 40, 0.15);
+}
+
+/* Submit Button */
+
+.submit-btn {
+    width: 100%;
+    padding: 14px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: linear-gradient(
+        90deg,
+        #F28C28,
+        #FFB45E
+    );
+
+    color: #202124;
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+    margin-top: 8px;
+    transition: 0.3s ease;
+}
+
+.submit-btn:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+.submit-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Messages */
+
+.message {
+    display: none;
+
+    margin-top: 18px;
+    padding: 12px;
+
+    border-radius: 8px;
+
+    font-size: 13px;
+    line-height: 1.5;
+
+    overflow-wrap: anywhere;
+}
+
+.message.success {
+    display: block;
+    background: #123B32;
+    color: #72E6B2;
+}
+
+.message.error {
+    display: block;
+    background: #421F2B;
+    color: #FF9EAD;
+}
+
+/* Back Link */
+
+.back-link {
+    display: block;
+
+    text-align: center;
+    margin-top: 25px;
+
+    color: #F28C28;
+    text-decoration: none;
+
+    font-size: 14px;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+/* Hide Signup or Login Form */
+
+.hidden {
+    display: none !important;
+}
+
+/* Responsive Design */
+
+@media (max-width: 480px) {
+
+    .auth-container {
+        padding: 25px 20px;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+}

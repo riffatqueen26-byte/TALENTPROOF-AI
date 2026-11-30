@@ -1,0 +1,739 @@
+
+/* ==========================================
+   TALENTPROOF AI - ASSESSMENT CSS
+   MODERN ORANGE & CHARCOAL THEME
+========================================== */
+
+/* GLOBAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --dark-bg: #202124;
+    --header-bg: #282A2E;
+    --card-bg: #34363A;
+    --card-hover: #414348;
+    --orange: #F28C28;
+    --orange-light: #FFB45E;
+    --white: #F8F7F2;
+    --light-text: #B8B8B3;
+    --border: rgba(248, 247, 242, 0.13);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--dark-bg);
+    color: var(--white);
+    line-height: 1.6;
+}
+
+/* HEADER */
+
+.assessment-header {
+    width: 100%;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--header-bg);
+    border-bottom: 1px solid var(--border);
+}
+
+.logo {
+    text-decoration: none;
+    color: var(--white);
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: var(--orange);
+}
+
+.assessment-header nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.assessment-header nav a {
+    text-decoration: none;
+    color: var(--light-text);
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.assessment-header nav a:hover {
+    color: var(--orange);
+}
+
+#logoutBtn {
+    padding: 10px 22px;
+    background: linear-gradient(90deg, var(--orange), var(--orange-light));
+    color: #202124;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#logoutBtn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 18px #F28C2855;
+}
+
+/* MAIN CONTAINER */
+
+.assessment-container {
+    width: 86%;
+    max-width: 1250px;
+    margin: auto;
+}
+
+/* HERO SECTION */
+
+.hero-section {
+    padding: 90px 20px;
+    text-align: center;
+    background:
+        radial-gradient(circle at 20% 30%, #F28C2820, transparent 40%),
+        radial-gradient(circle at 80% 70%, #FFB45E12, transparent 40%);
+}
+
+.section-tag {
+    display: inline-block;
+    padding: 8px 18px;
+    border: 1px solid #F28C2855;
+    border-radius: 30px;
+    color: var(--orange-light);
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.hero-section h1 {
+    font-size: 52px;
+    line-height: 1.2;
+    font-weight: 800;
+    margin-bottom: 22px;
+}
+
+.hero-section h1 span {
+    background: linear-gradient(90deg, var(--orange), var(--orange-light));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.hero-section p {
+    max-width: 650px;
+    margin: auto;
+    color: var(--light-text);
+    font-size: 16px;
+}
+
+/* SKILLS SECTION */
+
+.skills-section {
+    padding: 45px 0 70px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.section-heading p {
+    color: var(--light-text);
+}
+
+/* ASSESSMENT GRID */
+
+.assessment-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+/* ASSESSMENT CARD */
+
+.assessment-card {
+    padding: 32px;
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 17px;
+    transition: 0.35s;
+    position: relative;
+    overflow: hidden;
+}
+
+.assessment-card::before {
+    content: "";
+    position: absolute;
+    width: 4px;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: linear-gradient(var(--orange), var(--orange-light));
+}
+
+.assessment-card:hover {
+    transform: translateY(-7px);
+    background: var(--card-hover);
+    border-color: var(--orange);
+    box-shadow: 0 12px 35px #F28C2822;
+}
+
+/* SKILL ICON */
+
+.skill-icon {
+    width: 65px;
+    height: 65px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    background: #F28C2822;
+    border: 1px solid #F28C2855;
+    border-radius: 14px;
+    margin-bottom: 22px;
+}
+
+/* CARD CONTENT */
+
+.assessment-card h3 {
+    font-size: 23px;
+    margin-bottom: 13px;
+}
+
+.assessment-card p {
+    color: var(--light-text);
+    font-size: 14px;
+    line-height: 1.8;
+    min-height: 75px;
+}
+
+/* SKILL DETAILS */
+
+.skill-details {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 22px 0;
+}
+
+.skill-details span {
+    padding: 7px 12px;
+    border-radius: 20px;
+    background: #F28C2818;
+    color: var(--orange-light);
+    font-size: 11px;
+    border: 1px solid #F28C2844;
+}
+
+/* START BUTTON */
+
+.start-btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 9px;
+    background: linear-gradient(90deg, var(--orange), var(--orange-light));
+    color: #202124;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.start-btn:hover {
+    transform: scale(1.03);
+    box-shadow: 0 5px 20px #F28C2855;
+}
+
+/* HOW IT WORKS */
+
+.info-section {
+    padding: 60px 0 85px;
+}
+
+.info-section > h2 {
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.info-card {
+    padding: 25px 20px;
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    transition: 0.3s;
+}
+
+.info-card:hover {
+    border-color: var(--orange);
+    transform: translateY(-5px);
+}
+
+.info-card span {
+    font-size: 25px;
+    font-weight: bold;
+    color: var(--orange);
+}
+
+.info-card h3 {
+    font-size: 17px;
+    margin: 15px 0 10px;
+}
+
+.info-card p {
+    color: var(--light-text);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* FOOTER */
+
+.assessment-footer {
+    padding: 35px 20px;
+    text-align: center;
+    background: var(--header-bg);
+    border-top: 1px solid var(--border);
+}
+
+.assessment-footer h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.assessment-footer p {
+    color: var(--light-text);
+    font-size: 13px;
+    margin: 5px 0;
+}
+
+/* QUIZ AND RESULT */
+
+.quiz-area {
+    scroll-margin-top: 30px;
+    margin: 30px 0 70px;
+}
+
+.quiz-card,
+.result-card {
+    max-width: 850px;
+    margin: auto;
+    padding: 35px;
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+}
+
+.quiz-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.quiz-label {
+    color: var(--orange);
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.quiz-top h2 {
+    margin-top: 8px;
+    font-size: 25px;
+}
+
+.question-counter {
+    color: var(--orange-light);
+    font-size: 14px;
+}
+
+/* PROGRESS BAR */
+
+.progress-container {
+    margin-bottom: 30px;
+}
+
+.progress-bar {
+    height: 9px;
+    background: #55575B;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--orange), var(--orange-light));
+    border-radius: 20px;
+    transition: width 0.3s;
+}
+
+/* QUESTIONS */
+
+.question-title {
+    font-size: 23px;
+    margin-bottom: 25px;
+}
+
+.options-list {
+    display: grid;
+    gap: 13px;
+}
+
+.option-btn {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    padding: 16px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: #282A2E;
+    color: var(--white);
+    text-align: left;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.option-btn:hover,
+.option-btn.selected {
+    border-color: var(--orange);
+    background: #493A2D;
+}
+
+.option-letter {
+    min-width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #F28C2833;
+    border-radius: 7px;
+    color: var(--orange-light);
+    font-weight: bold;
+}
+
+/* QUIZ NAVIGATION */
+
+.quiz-navigation {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.nav-btn {
+    padding: 13px 23px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.nav-btn.primary {
+    background: linear-gradient(90deg, var(--orange), var(--orange-light));
+    color: #202124;
+}
+
+.nav-btn.secondary {
+    background: #55575B;
+    color: var(--white);
+}
+
+.nav-btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.nav-btn:not(:disabled):hover {
+    transform: translateY(-3px);
+}
+
+/* RESULT */
+
+.result-card {
+    text-align: center;
+    padding: 45px 25px;
+}
+
+.result-icon {
+    font-size: 55px;
+}
+
+.result-card h2 {
+    font-size: 30px;
+    margin: 15px 0;
+}
+
+.result-skill {
+    color: var(--orange-light);
+    margin-bottom: 20px;
+}
+
+.score-circle {
+    width: 145px;
+    height: 145px;
+    margin: 25px auto;
+    border: 8px solid var(--orange);
+    border-right-color: var(--orange-light);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.score-circle span {
+    font-size: 38px;
+    font-weight: bold;
+}
+
+.feedback-text {
+    color: var(--light-text);
+    margin: 18px 0;
+}
+
+.result-note {
+    color: var(--light-text);
+    font-size: 12px;
+    margin: 15px 0 25px;
+}
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 900px) {
+    .assessment-container {
+        width: 90%;
+    }
+
+    .info-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-section h1 {
+        font-size: 42px;
+    }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+    .assessment-header {
+        padding: 18px 5%;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .assessment-header nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .hero-section {
+        padding: 65px 10px;
+    }
+
+    .hero-section h1 {
+        font-size: 34px;
+    }
+
+    .hero-section p {
+        font-size: 14px;
+    }
+
+    .section-heading h2 {
+        font-size: 25px;
+    }
+
+    .assessment-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .assessment-card {
+        padding: 27px 22px;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .info-section > h2 {
+        font-size: 25px;
+    }
+
+    .quiz-card {
+        padding: 22px 16px;
+    }
+
+    .quiz-top {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .question-title {
+        font-size: 19px;
+    }
+
+    .quiz-navigation {
+        flex-direction: column;
+    }
+
+    .nav-btn {
+        width: 100%;
+    }
+}
+/* =================================
+   TALENTPROOF AI BRAND LOGO
+================================= */
+
+.brand-logo-icon {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    border-radius: 10px;
+    flex-shrink: 0;
+    display: block;
+}
+
+.logo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    text-decoration: none;
+}
+
+.logo .accent {
+    color: #F28C28 !important;
+}
+
+.assessment-header .logo {
+    font-size: 21px;
+    font-weight: 800;
+}
+
+.assessment-footer .brand-logo-icon {
+    width: 52px;
+    height: 52px;
+}
+
+.assessment-footer .logo {
+    margin-bottom: 15px;
+}
+/* ASSESSMENT PAGE BRAND COLORS */
+
+.assessment-header .logo,
+.assessment-footer .logo {
+    color: #F8F7F2 !important;
+}
+
+.assessment-header .logo .accent,
+.assessment-footer .logo .accent {
+    color: #F28C28 !important;
+}
+
+.assessment-header .logo,
+.assessment-footer .logo {
+    text-decoration: none;
+}
+/* =================================
+   ASSESSMENT LOGO COLOR FIX
+================================= */
+
+.assessment-header a.logo,
+.assessment-footer a.logo {
+    color: #F8F7F2 !important;
+    text-decoration: none !important;
+}
+
+.assessment-header a.logo span,
+.assessment-footer a.logo span {
+    color: #F8F7F2 !important;
+}
+
+.assessment-header a.logo span .accent,
+.assessment-footer a.logo span .accent {
+    color: #F28C28 !important;
+}
+
+.assessment-header .brand-logo-icon,
+.assessment-footer .brand-logo-icon {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+/* FOOTER LINKS STYLE */
+.assessment-footer .footer-links a {
+    color: #F8F7F2 !important;
+    text-decoration: none !important;
+    transition: color 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.assessment-footer .footer-links a:hover {
+    color: #F28C28 !important;
+    text-decoration: none !important;
+}
+/* FOOTER LINKS STYLE */
+.assessment-footer .footer-links a {
+    color: #F8F7F2 !important;
+    text-decoration: none !important;
+    transition: color 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.assessment-footer .footer-links a:hover {
+    color: #F28C28 !important;
+    text-decoration: none !important;
+}
+.assessment-footer .footer-links a {
+    font-size: 12px !important;
+    color: #F8F7F2 !important;
+    text-decoration: none !important;
+}
+.assessment-footer .footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.assessment-footer .footer-links a {
+    font-size: 12px !important;
+    color: #F8F7F2 !important;
+    text-decoration: none !important;
+}
