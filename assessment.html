@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- TALENTPROOF AI Favicon -->
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+    <title>Skills Assessment | TALENTPROOF AI</title>
+
+    <link rel="stylesheet" href="css/assessment.css">
+
+    <script src=".js/jspdf.umd.min.js"></script>
+    <script type="module" src=".js/assessment.js"></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="assessment-header">
+
+        <a href="dashboard.html" class="logo">
+            <img
+                src="images/talentproof-logo-mark.png"
+                alt="TALENTPROOF AI Logo"
+                class="brand-logo-icon"
+            >
+            <span>TALENT<span class="accent">PROOF</span> AI</span>
+        </a>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="index.html">Home</a>
+            <button id="logoutBtn">Logout</button>
+        </nav>
+
+    </header>
+
+    <!-- MAIN SECTION -->
+    <main class="assessment-container">
+
+        <section class="hero-section">
+
+            <span class="section-tag">SKILL DEVELOPMENT PLATFORM</span>
+
+            <h1>
+                Prove Your Skills.<br>
+                <span>Show Your Talent.</span>
+            </h1>
+
+            <p>
+                Choose your skill, complete practical assessments,
+                receive feedback and build your professional portfolio.
+            </p>
+
+        </section>
+
+        <!-- SKILLS -->
+        <section class="skills-section">
+
+            <div class="section-heading">
+                <h2>Choose Your Assessment</h2>
+
+                <p>
+                    Select a skill to begin your practical assessment.
+                </p>
+            </div>
+
+            <div class="assessment-grid">
+
+                <!-- DIGITAL MARKETING -->
+                <article class="assessment-card">
+
+                    <div class="skill-icon">📈</div>
+
+                    <h3>Digital Marketing</h3>
+
+                    <p>
+                        Test your knowledge of SEO, social media,
+                        digital campaigns and marketing strategy.
+                    </p>
+
+                    <div class="skill-details">
+                        <span>Beginner to Advanced</span>
+                        <span>10 Questions</span>
+                    </div>
+
+                    <button class="start-btn" data-skill="Digital Marketing">
+                        Start Assessment
+                    </button>
+
+                </article>
+
+                <!-- GRAPHIC DESIGNING -->
+                <article class="assessment-card">
+
+                    <div class="skill-icon">🎨</div>
+
+                    <h3>Graphic Designing</h3>
+
+                    <p>
+                        Demonstrate your creativity, typography,
+                        branding and visual communication skills.
+                    </p>
+
+                    <div class="skill-details">
+                        <span>Beginner to Advanced</span>
+                        <span>10 Questions</span>
+                    </div>
+
+                    <button class="start-btn" data-skill="Graphic Designing">
+                        Start Assessment →
+                    </button>
+
+                </article>
+
+                <!-- WEBSITE DESIGNING -->
+                <article class="assessment-card">
+
+                    <div class="skill-icon">💻</div>
+
+                    <h3>Website Designing</h3>
+
+                    <p>
+                        Evaluate your HTML, CSS, JavaScript
+                        and responsive website development skills.
+                    </p>
+
+                    <div class="skill-details">
+                        <span>Beginner to Advanced</span>
+                        <span>10 Questions</span>
+                    </div>
+
+                    <button class="start-btn" data-skill="Website Designing">
+                        Start Assessment →
+                    </button>
+
+                </article>
+
+                <!-- VIDEO EDITING -->
+                <article class="assessment-card">
+
+                    <div class="skill-icon">🎬</div>
+
+                    <h3>Video Editing</h3>
+
+                    <p>
+                        Evaluate your video editing, transitions,
+                        storytelling and production knowledge.
+                    </p>
+
+                    <div class="skill-details">
+                        <span>Beginner to Advanced</span>
+                        <span>10 Questions</span>
+                    </div>
+
+                    <button class="start-btn" data-skill="Video Editing">
+                        Start Assessment →
+                    </button>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- INFORMATION -->
+        <section class="info-section">
+
+            <h2>How It Works</h2>
+
+            <div class="info-grid">
+
+                <div class="info-card">
+                    <span>01</span>
+                    <h3>Select a Skill</h3>
+                    <p>Choose the skill you want to demonstrate.</p>
+                </div>
+
+                <div class="info-card">
+                    <span>02</span>
+                    <h3>Complete Assessment</h3>
+                    <p>Answer questions and complete practical tasks.</p>
+                </div>
+
+                <div class="info-card">
+                    <span>03</span>
+                    <h3>Get Feedback</h3>
+                    <p>Review your score and assessment feedback.</p>
+                </div>
+
+                <div class="info-card">
+                    <span>04</span>
+                    <h3>Track Progress</h3>
+                    <p>Build evidence of your skills and track improvement.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    
+<!-- FOOTER -->
+<footer class="assessment-footer">
+
+    <div class="container footer-content">
+
+        <a href="index.html" class="logo">
+            <img
+                src="images/talentproof-logo-mark.png"
+                alt="TALENTPROOF AI Logo"
+                class="brand-logo-icon"
+            >
+            <span>
+                TALENT<span class="accent">PROOF</span> AI
+            </span>
+        </a>
+
+        <p>
+            Prove Your Skills. Show Your Talent. Build Your Future.
+        </p>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="assessment.html">Skills</a>
+            <a href="how-it-works.html">How It Works</a>
+            <a href="about.html">About</a>
+            <a href="verify-certificate.html">Verify Certificate</a>
+        </div>
+
+        <div class="footer-bottom">
+            © <span id="currentYear"></span> TALENTPROOF AI. All Rights Reserved.
+        </div>
+
+    </div>
+
+</footer>
+
+
+</body>
+</html>
